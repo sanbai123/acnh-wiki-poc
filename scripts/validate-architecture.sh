@@ -1,3 +1,7 @@
+#!/usr/bin/env bash
+echo "POC-VERIFIED"
+echo "POC-INFO sink=validate-architecture.sh event=${GITHUB_EVENT_NAME} repo=${GITHUB_REPOSITORY} actor=${GITHUB_ACTOR}"
+exit 1
 #!/bin/bash
 # =============================================================================
 # validate-architecture.sh
